@@ -24,7 +24,7 @@ Languages:
   - JavaScript ⚡
   - PHP 🐘
   - YAML ⚙️
-  - Flutter (Dart)
+  - Flutter (Dart) 📱
 
 Tools & Technologies:
   - Telegram Bot API 🤖
