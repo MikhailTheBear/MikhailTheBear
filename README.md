@@ -2,13 +2,13 @@
 
 # 👋 Hi there, I'm MikhailTheBear!
 
-🎮 Developer | 🤖 Bot Creator | 💻 Python Enthusiast
+🎮 Developer | 🤖 Bot Creator | 💻 Python Enthusiast | 🌐 Web coder
 
 ---
 
 ## 🚀 About Me
 
-* 🔭 I’m currently working on **Telegram & Discord bots**
+* 🔭 I’m currently working on **BearCord - My own Messenger**
 * 🧠 Learning more about **automation, APIs, and backend systems**
 * 🎯 Creator of **Bear-OS**
 * 💰 Building custom **shop systems with virtual currencies (BearCoin)**
@@ -24,6 +24,7 @@ Languages:
   - JavaScript ⚡
   - PHP 🐘
   - YAML ⚙️
+  - Flutter (Dart)
 
 Tools & Technologies:
   - Telegram Bot API 🤖
@@ -31,12 +32,14 @@ Tools & Technologies:
   - MySQL / JSON Databases 🗄️
   - RCON (Minecraft Automation) 🎮
   - Tkinter GUI 🖥️
+  - BearCord Api 🐻
 ```
 
 ---
 
 ## 🌟 My Projects
 
+* 💬 BearCord - My own Messenger
 * 🎛️ BearPanel (Laravel Game servers panel like a pterodactyl)
 * 🖥️ Bear-OS (Custom Python GUI OS)
 * 🎮 Minecraft Server Systems (DeluxeMenus, plugins, automation)
@@ -66,8 +69,6 @@ Tools & Technologies:
 ---
 
 ## 🧩 Quote
-
-> "Code. Create. Improve. Repeat."
-
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?size=30&lines=Code.;Create.;Improve.;Repeat.)](https://git.io/typing-svg)
 ---
 
